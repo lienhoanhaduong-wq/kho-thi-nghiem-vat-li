@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tn1-faraday",
+    "code": "TN 01",
+    "title": "Cảm ứng điện từ Faraday",
+    "grade": "Vật lí 12",
+    "chapter": "Chương III · Từ trường",
+    "formula": "e_c = −N · (ΔΦ / Δt)",
+    "summary": "Kéo trực tiếp thanh nam châm thẳng N–S qua lòng ống dây nối điện kế G, khảo sát tốc độ biến thiên từ thông và định luật Lenz.",
+    "file": "labs/tn1_cam_ung_dien_tu_faraday.html",
+    "icon": "faraday",
+    "tags": ["Cảm ứng điện từ", "Faraday", "Lenz", "Điện kế G"]
+  },
+  {
+    "id": "tn2-solenoid",
+    "code": "TN 02",
+    "title": "Từ trường ống dây có dòng điện",
+    "grade": "Vật lí 12",
+    "chapter": "Chương III · Từ trường",
+    "formula": "B = 4π·10⁻⁷ · μ · (N/ℓ) · I",
+    "summary": "Thay đổi dòng điện I, số vòng N, đảo cực pin và lồng lõi sắt non để quan sát đường sức từ kín và kim la bàn theo quy tắc nắm bàn tay phải.",
+    "file": "labs/tn2_tu_truong_ong_day.html",
+    "icon": "solenoid",
+    "tags": ["Nam châm điện", "Solenoid", "Đường sức từ", "Lõi sắt"]
+  },
+  {
+    "id": "tn3-ac-generator",
+    "code": "TN 03",
+    "title": "Máy phát điện xoay chiều",
+    "grade": "Vật lí 12",
+    "chapter": "Chương III · Cảm ứng điện từ",
+    "formula": "e(t) = E₀·sin(ωt) ; E₀ = ωNBS",
+    "summary": "Điều chỉnh tần số quay rôto f, số vòng N và từ trường B để quan sát kim điện kế G dao động và đồ thị hình sin vẽ trực tiếp trên dao động kí.",
+    "file": "labs/tn3_may_phat_dien_xoay_chieu.html",
+    "icon": "generator",
+    "tags": ["Xoay chiều", "Máy phát điện", "Dao động kí", "Hình sin"]
+  }
+]
